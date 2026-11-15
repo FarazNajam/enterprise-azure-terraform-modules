@@ -1,7 +1,7 @@
 variable "resource_groups" {
   type = map(object({
-    name = string
+    name     = string
     location = string
-    tags = map(string)
+    tags     = map(string)
   }))
 }

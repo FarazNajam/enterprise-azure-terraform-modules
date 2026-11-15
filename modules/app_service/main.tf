@@ -1,5 +1,5 @@
 resource "azurerm_service_plan" "asp" {
-  for_each = var.app_services
+  for_each            = var.app_services
   name                = each.value.app_service_plan_name
   resource_group_name = var.rg_name[each.value.rg_key]
   location            = var.location[each.value.rg_key]
@@ -26,7 +26,11 @@ resource "azurerm_linux_web_app" "as" {
 
   app_settings = each.value.app_settings
 
-  identity {
-    type = "SystemAssigned"
+  dynamic "identity" {
+    for_each = each.value.enable_system_assigned_identity ? [1] : []
+
+    content {
+      type = "SystemAssigned"
+    }
   }
 }

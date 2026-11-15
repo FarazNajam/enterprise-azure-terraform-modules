@@ -1,7 +1,7 @@
 variable "role_assignments" {
   type = map(object({
-    principal_key = string
-    scope = string
+    principal_key        = string
+    scope                = string
     role_definition_name = string
   }))
 }

@@ -1,15 +1,15 @@
 variable "app_service_plan_name" {
-  type        = string
+  type = string
 }
 
 variable "location" {
-  type        = string
+  type = string
 }
 
 variable "rg_name" {
-  type        = string
+  type = string
 }
 
 variable "app_service_name" {
-  type        = string
+  type = string
 }

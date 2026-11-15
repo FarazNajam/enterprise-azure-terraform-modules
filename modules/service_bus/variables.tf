@@ -8,8 +8,8 @@ variable "location" {
 
 variable "service_bus" {
   type = map(object({
-    name = string
-    sku = string
+    name   = string
+    sku    = string
     rg_key = string
   }))
 }

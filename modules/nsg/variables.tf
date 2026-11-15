@@ -1,6 +1,6 @@
 variable "nsgs" {
   type = map(object({
-    name = string
+    name   = string
     rg_key = string
   }))
 }

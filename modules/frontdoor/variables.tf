@@ -1,22 +1,22 @@
 variable "rg_name" {
-  type        = map(string)
+  type = map(string)
 }
 
 variable "location" {
-  type        = map(string)
+  type = map(string)
 }
 
 variable "fd_profile" {
   type = map(object({
-    name = string
-    sku = string
+    name                     = string
+    sku                      = string
     response_timeout_seconds = number
-    rg_key = string
+    rg_key                   = string
   }))
 }
 
 variable "app_hostname" {
-  type        = map(string)
+  type = map(string)
 }
 
 variable "fd_endpoint" {

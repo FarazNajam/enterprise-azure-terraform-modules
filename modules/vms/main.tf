@@ -1,5 +1,5 @@
 resource "azurerm_network_interface" "nis" {
-  for_each = var.nics
+  for_each            = var.nics
   name                = each.value.network_interface_name
   location            = var.location[each.value.rg_key]
   resource_group_name = var.rg_name[each.value.rg_key]
@@ -12,7 +12,7 @@ resource "azurerm_network_interface" "nis" {
 }
 
 resource "azurerm_virtual_machine" "vms" {
-  for_each = var.vms
+  for_each              = var.vms
   name                  = each.value.name
   location              = var.location[each.value.rg_key]
   resource_group_name   = var.rg_name[each.value.rg_key]

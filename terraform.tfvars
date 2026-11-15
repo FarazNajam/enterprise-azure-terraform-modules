@@ -80,11 +80,11 @@ subnets = {
 
 sqlservers = {
   sqlserver_flaskapp = {
-    name           = "p-auea-flaskapp-sqlserver"
-    version        = "12.0"
-    entra_admin_login    = "SQL Platform Administrators"
+    name                  = "p-auea-flaskapp-sqlserver"
+    version               = "12.0"
+    entra_admin_login     = "SQL Platform Administrators"
     entra_admin_object_id = "659e1d68-c4a5-49c8-834a-b38f376ddf5a"
-    rg_key         = "flask_app"
+    rg_key                = "flask_app"
   }
 }
 

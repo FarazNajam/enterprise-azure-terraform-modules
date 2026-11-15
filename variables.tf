@@ -56,10 +56,13 @@ variable "subnets" {
 
 variable "app_services" {
   type = map(object({
-    app_service_plan_name = string
-    app_service_name      = string
-    rg_key                = string
-    subnet_key            = string
+    app_service_name                = string
+    app_service_plan_name           = string
+    rg_key                          = string
+    subnet_key                      = string
+    app_settings                    = optional(map(string), {})
+    startup_command                 = optional(string, "")
+    enable_system_assigned_identity = optional(bool, false)
   }))
 }
 
@@ -76,11 +79,11 @@ variable "app_services_vnet_integration" {
 
 variable "sqlservers" {
   type = map(object({
-    name = string
-    version = string
-    entra_admin_login  = string
+    name                  = string
+    version               = string
+    entra_admin_login     = string
     entra_admin_object_id = string
-    rg_key = string
+    rg_key                = string
   }))
 }
 
